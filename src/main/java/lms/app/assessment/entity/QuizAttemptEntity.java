@@ -1,4 +1,4 @@
-package lms.app.assesment.entity;
+package lms.app.assessment.entity;
 
 import java.time.Instant;
 import java.util.UUID;
@@ -8,7 +8,7 @@ import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.Id;
 import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
-import lms.app.user.entity.UserEntity;
+import lms.app.user.entity.User;
 
 @Entity
 @Table(name = "quiz_attempts")
@@ -19,7 +19,7 @@ public class QuizAttemptEntity {
     private UUID id;
 
     @ManyToOne
-    private UserEntity user;
+    private User user;
 
     @ManyToOne
     private QuizEntity quiz;

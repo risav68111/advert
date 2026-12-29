@@ -1,11 +1,9 @@
 package lms.app.course.repository;
 
-import java.util.UUID;
-
 import org.springframework.data.jpa.repository.JpaRepository;
 
-import lms.app.course.entity.CourseEntity;
+import lms.app.course.entity.CourseCategoryEntity;
 
-public interface CourseCategoryRepository extends JpaRepository<CourseEntity, UUID>{
-    
+public interface CourseCategoryRepository extends JpaRepository<CourseCategoryEntity, Long> {
+
 }

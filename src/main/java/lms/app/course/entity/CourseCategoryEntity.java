@@ -8,7 +8,7 @@ import jakarta.persistence.Table;
 
 @Entity
 @Table(name = "course_categories")
-public class CouseCategoryEntity {
+public class CourseCategoryEntity {
 
     @Id
     @GeneratedValue

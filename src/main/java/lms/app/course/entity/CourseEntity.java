@@ -13,7 +13,7 @@ import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
 import lms.app.course.enums.CourseLevel;
 import lms.app.course.enums.CourseStatus;
-import lms.app.user.entity.UserEntity;
+import lms.app.user.entity.User;
 
 @Entity
 @Table(name = "courses")
@@ -27,7 +27,7 @@ public class CourseEntity {
     private String description;
 
     @ManyToOne
-    private UserEntity instructor;
+    private User instructor;
 
     @Enumerated(EnumType.STRING)
     private CourseLevel level;

@@ -12,7 +12,7 @@ import lombok.RequiredArgsConstructor;
 @RequiredArgsConstructor
 public class ModulesService {
 
-    private ModuleRepository moduleRepository; 
+    private final ModuleRepository moduleRepository; 
 
     public List<ModuleEntity> allModules() {
         return moduleRepository.findAll();

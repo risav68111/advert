@@ -1,4 +1,4 @@
-package lms.app.assesment.entity;
+package lms.app.assessment.entity;
 
 import java.util.UUID;
 
